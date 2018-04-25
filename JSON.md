@@ -1,6 +1,3 @@
-Welcome to the demoToy wiki!
-
-JSON FORMAT
 {
 	"toy": {
 		"toyId": "23",
