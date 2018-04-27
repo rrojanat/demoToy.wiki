@@ -22,3 +22,15 @@ Using ToyCriteria model class to pass parameters<BR>
 Return List of Toy model class
 ### Example
 [{toyId: 1, name: Balance Training Bicycle, gender: Male, age: Toddler, price: 11.25, brand: SportsFun, qty: 20, toyImg: /img/1.jpg}, {toyId: 2, name: 43 Piece Dinner Set, gender: Female, age: Toddler, price: 14.50, brand: SportsFun, qty: 20, toyImg: /img/2.jpg}]
+
+# Get Cart Service
+GET /rest/cart/{Id}<BR>
+Return Cart model class
+### Example
+[{cartId: 1, subTotal: 14.25, shoppingFee: 50.00, total: 64.25, shoppingName: Steve Smith, addr1: 172 St Mary Road, addr2: Bergandi Hall, city: London, province: London, postcode: 40527, email: test@test.abc}]
+
+# Create Cart Service
+PUT /rest/cart
+Return Cart model class
+### Example
+Similar to Get Cart Service
