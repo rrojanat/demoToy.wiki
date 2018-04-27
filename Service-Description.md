@@ -30,7 +30,13 @@ Return Cart model class
 [{cartId: 1, subTotal: 14.25, shoppingFee: 50.00, total: 64.25, shoppingName: Steve Smith, addr1: 172 St Mary Road, addr2: Bergandi Hall, city: London, province: London, postcode: 40527, email: test@test.abc}]
 
 # Create Cart Service
-PUT /rest/cart
+PUT /rest/cart<BR>
 Return Cart model class
 ### Example
 Similar to Get Cart Service
+
+# View Cart Detail Service
+GET /rest/cart/{Id}/detail<BR>
+Return List of CartDetail model class of specified Cart Id
+## Example
+[{cartDetailId: 1, cartId: 1, toyId: 1, qty: 2, detailPrice: 22.50, name: Balance Training Bicycle, gender: Male, age: Toddler, price: 11.25, brand: SportsFun, stockQty: 20}, {cartDetailId: 2, cartId: 1, toyId: 1, qty: 1, detailPrice: 11.25, name: Balance Training Bicycle, gender: Male, age: Toddler, price: 11.25, brand: SportsFun, stockQty: 20}]
